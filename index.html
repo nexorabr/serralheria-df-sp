@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Serralheria DF | Serralheria na Casa Verde, São Paulo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--ink:#111315;--ink2:#1c2024;--or:#e85d1f;--cc:#e8e5df;--tx:#1a1d20}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Barlow',sans-serif;color:var(--tx);background:var(--cc);line-height:1.55}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.n,legend,summary,.bt{font-family:'Barlow Condensed',sans-serif}
+h1,h2,h3{line-height:.98;text-transform:uppercase}
+.w{padding:0 20px;max-width:1160px;margin:0 auto}
+.bt{display:inline-block;background:var(--or);color:#111;font-weight:800;font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase;padding:15px 24px;text-decoration:none}
+.bt2{display:inline-block;color:#fff;border:2px solid #fff;font-family:'Barlow Condensed';font-weight:700;font-size:1.15rem;letter-spacing:.04em;text-transform:uppercase;padding:13px 22px;text-decoration:none}
+.dk{background:var(--ink);color:#fff}
+.top{display:grid;grid-template-columns:minmax(0,1fr)}
+.pic0{aspect-ratio:4/5;overflow:hidden;border-bottom:8px solid var(--or)}.pic0 img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:34px 20px 46px}
+.eyebrow{font-family:'Barlow Condensed';font-size:1rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or);font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(3rem,15vw,5.6rem);font-weight:800}
+h1 em{font-style:normal;color:var(--or)}
+.l{margin:18px 0 26px;font-size:1.08rem;color:#cfd3d6;max-width:34em}
+.cta{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.nota{background:var(--or);color:#111;padding:16px 20px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;justify-content:center;font-weight:600}
+.nota b{font-family:'Barlow Condensed';font-size:2.4rem;font-weight:800}
+section{padding:68px 0}
+h2{font-size:clamp(2.4rem,10vw,3.8rem);font-weight:800;margin-bottom:14px}
+.sub{max-width:38em;color:#4a5057;margin-bottom:30px}.dk .sub{color:#b4babf}
+.sv{background:#fff;margin-bottom:24px;border-left:8px solid var(--or);display:grid;grid-template-columns:minmax(0,1fr)}
+.pic{overflow:hidden}.sv .pic{aspect-ratio:4/5}.sv .pic img{width:100%;height:100%;object-fit:cover}
+.sv .tx{padding:22px 22px 28px}
+.sv h3{font-size:2.1rem;font-weight:700;margin:4px 0 10px}.sv p{margin-bottom:18px;color:#3b4046}
+.n{color:var(--or);font-weight:800;font-size:1.1rem;letter-spacing:.12em}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gal figure{aspect-ratio:3/4;overflow:hidden;background:var(--ink2)}.gal img{width:100%;height:100%;object-fit:cover}
+.pas{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.pas div{border-top:4px solid var(--or);padding:14px 0 6px}
+.pas b{font-family:'Barlow Condensed';font-size:1.9rem;text-transform:uppercase;display:block;margin-bottom:4px}
+.pas span{color:#4a5057}
+blockquote{background:#fff;padding:26px 24px;margin-bottom:16px;border-top:6px solid var(--or);color:var(--tx)}
+.st{color:#c24a14;letter-spacing:.14em;margin-bottom:10px}
+blockquote p{font-size:1.05rem;margin-bottom:12px}
+cite{font-style:normal;font-weight:600;color:#4a5057;font-size:.92rem}
+form[data-pedido]{background:var(--ink);padding:28px 22px;color:#fff}
+fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:18px}
+legend{font-weight:700;font-size:1.8rem;text-transform:uppercase;margin-bottom:12px}
+fieldset label{border:2px solid #3b4249;padding:13px 14px;display:block;color:#fff}
+fieldset label:has(input[type=checkbox]:checked){background:var(--or);border-color:var(--or);color:#111;font-weight:700}
+label:has(:focus-visible){outline:3px solid #fff;outline-offset:2px}
+form input[type=text]{padding:13px;margin:8px 0 16px;border:2px solid #3b4249;background:#0b0c0d;color:#fff;font-family:inherit}
+form>label[for]{display:block}
+[data-msg]{background:#0b0c0d;padding:14px;margin-bottom:18px;color:#d5d9dc;font-size:.95rem}
+details{background:#fff;border-left:6px solid var(--ink);padding:6px 20px;margin-bottom:10px}
+summary{font-weight:700;font-size:1.35rem;text-transform:uppercase}
+details p{padding:0 0 16px;color:#3b4046}
+.hr{display:grid;gap:8px;max-width:420px;margin-top:10px}
+.hr div{display:flex;justify-content:space-between;border-bottom:1px solid #333a40;padding:8px 0}
+footer{background:#08090a;color:#9aa1a6;padding:34px 20px 110px;font-size:.9rem}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fix.on{transform:none}.fix a{display:block;box-shadow:0 8px 24px #0007}
+@media(min-width:900px){
+.top{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);min-height:100vh;max-height:900px}
+.top .tx{padding:80px 6vw 60px;align-self:center}.pic0{order:2;aspect-ratio:auto;border-bottom:0;border-left:8px solid var(--or)}
+.cta{flex-direction:row}
+.sv{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sv .pic{aspect-ratio:auto;min-height:420px}.sv .tx{align-self:center;padding:40px}
+.sv:nth-child(even) .pic{order:2}
+.gal{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pas{grid-template-columns:repeat(3,minmax(0,1fr))}
+.rv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}blockquote{margin:0}
+.fix{display:none}}
+</style></head><body>
+<header class="dk top"><div class="pic0"><img src="img/hero.jpg" alt="Portão feito pela Serralheria DF" fetchpriority="high"></div>
+<div class="tx"><p class="eyebrow" data-abre="0">Serralheria na Casa Verde, São Paulo</p><h1 data-abre="1">Portão, grade e escada <em>sob medida.</em></h1>
+<p class="l" data-abre="2">Portões, grades de segurança, escadas e corrimãos, estruturas em inox e metal. Fabricação própria na Av. Casa Verde. Mande foto e medida e peça seu orçamento.</p>
+<div class="cta" data-abre="3"><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a><a data-btn class="bt2" href="#servicos">Ver serviços</a></div></div></header>
+<div class="nota"><b>4,9 ★</b><span>nota no Google · 114 avaliações de clientes</span></div>
+<section id="servicos"><div class="w"><h2 data-entra="sobe">O que a gente faz</h2><p class="sub">Cada serviço abaixo é um trabalho feito pela Serralheria DF. Escolha o seu e peça o orçamento direto no WhatsApp.</p><article class="sv" data-entra="foto"><div class="pic"><img src="img/s1.jpg" alt="Portão de correr" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Portão de correr</h3><p>Portão de ferro e chapa sob medida, com a estrutura pintada para durar.</p><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20port%C3%A3o%20de%20correr." target="_blank" rel="noopener">Orçar portão de correr</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s2.jpg" alt="Portão de garagem" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Portão de garagem</h3><p>Portão fechado para garagem, com porta de pedestre embutida.</p><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20port%C3%A3o%20de%20garagem." target="_blank" rel="noopener">Orçar portão de garagem</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s3.jpg" alt="Grade de segurança para porta" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Grade de segurança para porta</h3><p>Grade em barras para porta de vidro e de correr, com fecho.</p><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20grade%20de%20seguran%C3%A7a%20para%20porta." target="_blank" rel="noopener">Orçar grade de segurança para porta</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s4.jpg" alt="Escada e corrimão" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Escada e corrimão</h3><p>Corrimão de ferro para escada, com fixação firme no degrau e na parede.</p><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20escada%20e%20corrim%C3%A3o." target="_blank" rel="noopener">Orçar escada e corrimão</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s5.jpg" alt="Grade de janela e sacada" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Grade de janela e sacada</h3><p>Grades para janelas e portas de varanda, na cor da casa.</p><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20grade%20de%20janela%20e%20sacada." target="_blank" rel="noopener">Orçar grade de janela e sacada</a></div></article><article class="sv" data-entra="foto"><div class="pic"><img src="img/s6.jpg" alt="Estrutura em inox e metal" loading="lazy"></div><div class="tx"><span class="n">06</span><h3>Estrutura em inox e metal</h3><p>Estruturas e móveis metálicos sob medida, em inox ou ferro.</p><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20estrutura%20em%20inox%20e%20metal." target="_blank" rel="noopener">Orçar estrutura em inox e metal</a></div></article></div></section>
+<section class="dk"><div class="w"><h2>Trabalhos feitos</h2><p class="sub">Detalhes de portões, grades, escada e estrutura de obras reais.</p><div class="gal"><figure><img src="img/g1.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g2.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g3.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g4.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g5.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g6.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g7.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure><figure><img src="img/g8.jpg" alt="Trabalho feito pela Serralheria DF" loading="lazy"></figure></div></div></section>
+<section><div class="w"><h2>Como funciona</h2><p class="sub">Sem complicação: você conversa direto pelo WhatsApp.</p><div class="pas"><div><b>1. Mande uma mensagem</b><span>Conte o que precisa e, se puder, mande foto e medida do local.</span></div><div><b>2. Receba o orçamento</b><span>Com as informações, passamos o valor do serviço.</span></div><div><b>3. Serviço feito</b><span>Combinado o orçamento, a peça é fabricada e instalada.</span></div></div></div></section>
+<section class="dk"><div class="w"><h2>Quem deu 5 estrelas</h2><p class="sub">Avaliações de clientes no Google, do jeito que foram escritas.</p><div class="rv"><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Ótimo serviço. Fiz uma escada para um beliche, e ficou excelente. Foi tudo feito rápido e a instalação certinha. Recomendo.  O Deyvison foi muito atencioso e educado. Nota 10.”</p><cite>Andrea · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Serviço excelente, prestativo, entregou antes do prazo. Totalmente confiável, vou contratar novamente depois para fazer outros serviços”</p><cite>Denys D. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Projetei alguns moveis e ofertei ao Deyvison para executar o serviço. Fez os moveis, 1 adega e uma estante-cabeceira de cama metálicos, com muita qualidade e conforme o projeto.”</p><cite>Kate O. · no Google</cite></blockquote><blockquote data-entra="sobe"><div class="st">★★★★★</div><p>“Fizemos 3 portões e duas janelas com a DF Serralheria. Ficou tudo muito bonito, preço justo e agilidade na entrega!<br>Já indiquei para o pessoal próximo, vale a pena. Super indico!”</p><cite>Amanda R. · no Google</cite></blockquote></div></div></section>
+<section><div class="w"><h2>Monte o pedido de orçamento</h2><p class="sub">Marque o que você precisa. A mensagem se escreve sozinha e você só envia.</p>
+<form data-pedido="5511958755349" data-oi="Oi! Vim pelo site e quero um orçamento de" data-verbo="pedir" data-vazio="serviço de serralheria" data-fim="Pode me passar um orçamento?">
+<fieldset><legend>Que serviço você precisa?</legend><label><input type="checkbox" value="portão de correr" checked>Portão de correr</label><label><input type="checkbox" value="portão de garagem">Portão de garagem</label><label><input type="checkbox" value="grade de segurança para porta">Grade de segurança para porta</label><label><input type="checkbox" value="escada e corrimão">Escada e corrimão</label><label><input type="checkbox" value="grade de janela e sacada">Grade de janela e sacada</label><label><input type="checkbox" value="estrutura em inox e metal">Estrutura em inox e metal</label></fieldset>
+<label for="det">Bairro e o que precisa</label><input id="det" type="text" maxlength="160" placeholder="Ex.: Casa Verde, portão de 3 m">
+<p data-msg aria-live="polite">Oi! Vim pelo site e quero pedir um orçamento.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5511958755349" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w" style="padding-top:0"><h2>Dúvidas</h2><p class="sub">As respostas mais comuns.</p>
+<details><summary>Onde vocês ficam?</summary><p>Na Av. Casa Verde, 1207, Casa Verde Média, São Paulo. Para saber se atendem o seu bairro, pergunte no WhatsApp.</p></details>
+<details><summary>Como peço um orçamento?</summary><p>Pelo WhatsApp (11) 95875-5349. Diga o serviço e o bairro e, se possível, envie foto e medida do local.</p></details>
+<details><summary>Qual o valor?</summary><p>Depende do serviço e da medida. Pergunte no WhatsApp e passamos o orçamento.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>Segunda, quarta, quinta e sexta das 7h às 18h; terça e sábado das 8h às 18h. Domingo fechado.</p></details>
+<details><summary>Que serviços vocês fazem?</summary><p>Portões, grades de segurança, escadas e corrimãos, grades de janela e sacada, estruturas em inox e metal. Para outro serviço, pergunte no WhatsApp.</p></details></div></section>
+<section class="dk"><div class="w"><h2>Horário e endereço</h2><p class="sub">Av. Casa Verde, 1207 · Casa Verde Média, São Paulo - SP, CEP 02530-000.</p><div class="hr"><div><span>Segunda, quarta, quinta e sexta</span><b>07:00 – 18:00</b></div><div><span>Terça e sábado</span><b>08:00 – 18:00</b></div><div><span>Domingo</span><b>Fechado</b></div></div><p style="margin-top:26px"><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp (11) 95875-5349</a></p></div></section>
+<footer>Serralheria DF · Casa Verde, São Paulo - SP</footer>
+<div class="fix" id="fix"><a data-btn class="bt" href="https://wa.me/5511958755349?text=Oi%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener">Pedir orçamento no WhatsApp</a></div>
+<script>var f=document.getElementById('fix');addEventListener('scroll',function(){f.classList.toggle('on',scrollY>700)},{passive:true});</script>
+<script src="kit.js" defer></script></body></html>
